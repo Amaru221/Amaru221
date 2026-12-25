@@ -23,7 +23,7 @@
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=sharp&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -37,7 +37,7 @@
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 ![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
-![JUCE](https://img.shields.io/badge/JUCE-2C2C2C?style=flat-square)
+![JUCE](https://img.shields.io/badge/JUCE-2C2C2C?style=flat-square&logo=juce&logoColor=white)
 ![egui](https://img.shields.io/badge/egui-1B1B1B?style=flat-square)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white)
@@ -59,8 +59,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Amaru221&show_icons=true&include_all_commits=true&locale=en&theme=tokyonight&hide_border=true&rank_icon=github" alt="Amaru221's GitHub stats: stars, commits, pull requests, issues and contributions" height="170" />
-<img src="https://streak-stats.demolab.com?user=Amaru221&theme=tokyonight&hide_border=true&locale=en" alt="Amaru221's GitHub streak: current streak, longest streak and total contributions" height="170" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Amaru221&theme=tokyonight" alt="Amaru221's GitHub stats: total stars, total commits, pull requests, issues and contributed repositories" height="185" />
+<img src="https://streak-stats.demolab.com?user=Amaru221&theme=tokyonight&hide_border=true&locale=en" alt="Amaru221's GitHub streak: current streak, longest streak and total contributions" height="185" />
 
 </div>
 
