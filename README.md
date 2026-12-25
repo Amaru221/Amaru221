@@ -8,57 +8,37 @@
 
 <h2 align="center">About me</h2>
 
-<p align="center">
-  I'm a cross-platform developer who likes software that runs natively and stays out of the way.<br/>
-  Most of what I build falls into three areas:
-</p>
+I'm a cross-platform developer who likes software that runs natively and stays out of the way.<br>
+Most of what I build falls into three areas:
 
-<p align="center">
-  <b>Desktop &amp; systems</b><br/>
-  Native Windows and Linux apps in Rust, C++ and Python: live wallpapers, voice changers, game launchers and other apps that live close to the OS.
-</p>
+**Desktop &amp; systems**<br>
+Native Windows and Linux apps in Rust, C++ and Python: live wallpapers, voice changers, game launchers and other apps that live close to the OS.
 
-<p align="center">
-  <b>Mobile</b><br/>
-  Android apps in Kotlin and Jetpack Compose, plus cross-platform reading and utility apps built with Flutter.
-</p>
+**Mobile**<br>
+Android apps in Kotlin and Jetpack Compose, plus cross-platform reading and utility apps built with Flutter.
 
-<p align="center">
-  <b>Self-hosted &amp; developer tooling</b><br/>
-  Go and TypeScript services, Jellyfin plugins in C#/.NET, and MCP servers for AI agents, including a self-hosted autonomous pentesting platform.
-</p>
+**Self-hosted &amp; developer tooling**<br>
+Go and TypeScript services, Jellyfin plugins in C#/.NET, and MCP servers for AI agents, including a self-hosted autonomous pentesting platform.
 
-<p align="center">
-  <i>I prefer software with no unnecessary accounts, no telemetry, and a self-hosted option whenever possible — so that's how I try to build it.</i>
-</p>
+*I prefer software with no unnecessary accounts, no telemetry, and a self-hosted option whenever possible — so that's how I try to build it.*
 
 <h2 align="center">Tech stack</h2>
 
-<h3 align="center">Languages</h3>
+### Languages
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=go,rust,py,cs,cpp,ts,js,php,dart,kotlin,java&theme=dark" alt="Go, Rust, Python, C#, C++, TypeScript, JavaScript, PHP, Dart, Kotlin, Java" />
-</p>
+![Go, Rust, Python, C#, C++, TypeScript, JavaScript, PHP, Dart, Kotlin, Java](https://skillicons.dev/icons?i=go,rust,py,cs,cpp,ts,js,php,dart,kotlin,java&theme=dark)
 
-<h3 align="center">Frameworks &amp; UI</h3>
+### Frameworks & UI
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,flutter,qt,react,symfony&theme=dark" alt=".NET, Flutter, Qt, React, Symfony" />
-</p>
+![.NET, Flutter, Qt, React, Symfony](https://skillicons.dev/icons?i=dotnet,flutter,qt,react,symfony&theme=dark)
 
-<h3 align="center">Data &amp; infrastructure</h3>
+### Data & infrastructure
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,githubactions,linux,windows,git,postman&theme=dark" alt="PostgreSQL, MySQL, SQLite, Docker, GitHub Actions, Linux, Windows, Git, Postman" />
-</p>
+![PostgreSQL, MySQL, SQLite, Docker, GitHub Actions, Linux, Windows, Git, Postman](https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,githubactions,linux,windows,git,postman&theme=dark)
 
-<h3 align="center">Also in my toolkit</h3>
+### Also in my toolkit
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/JUCE-2C2C2C?style=for-the-badge&logo=juce&logoColor=white" alt="JUCE" />
-  <img src="https://img.shields.io/badge/Jellyfin-00A4DC?style=for-the-badge&logo=jellyfin&logoColor=white" alt="Jellyfin" />
-</p>
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white) ![JUCE](https://img.shields.io/badge/JUCE-2C2C2C?style=for-the-badge&logo=juce&logoColor=white) ![Jellyfin](https://img.shields.io/badge/Jellyfin-00A4DC?style=for-the-badge&logo=jellyfin&logoColor=white)
 
 <h2 align="center">GitHub stats</h2>
 
