@@ -22,23 +22,33 @@ Go and TypeScript services, Jellyfin plugins in C#/.NET, and MCP servers for AI 
 
 *I prefer software with no unnecessary accounts, no telemetry, and a self-hosted option whenever possible — so that's how I try to build it.*
 
-<h2 align="center">Tech stack</h2>
+<h2>Tech stack</h2>
 
-### Languages
+<h3 align="center">Languages</h3>
 
-![Go, Rust, Python, C#, C++, TypeScript, JavaScript, PHP, Dart, Kotlin, Java](https://skillicons.dev/icons?i=go,rust,py,cs,cpp,ts,js,php,dart,kotlin,java&theme=dark)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,rust,py,cs,cpp,ts,js,php,dart,kotlin,java&theme=dark" alt="Go, Rust, Python, C#, C++, TypeScript, JavaScript, PHP, Dart, Kotlin, Java" />
+</p>
 
-### Frameworks & UI
+<h3 align="center">Frameworks &amp; UI</h3>
 
-![.NET, Flutter, Qt, React, Symfony](https://skillicons.dev/icons?i=dotnet,flutter,qt,react,symfony&theme=dark)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=dotnet,flutter,qt,react,symfony&theme=dark" alt=".NET, Flutter, Qt, React, Symfony" />
+</p>
 
-### Data & infrastructure
+<h3 align="center">Data &amp; infrastructure</h3>
 
-![PostgreSQL, MySQL, SQLite, Docker, GitHub Actions, Linux, Windows, Git, Postman](https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,githubactions,linux,windows,git,postman&theme=dark)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,githubactions,linux,windows,git,postman&theme=dark" alt="PostgreSQL, MySQL, SQLite, Docker, GitHub Actions, Linux, Windows, Git, Postman" />
+</p>
 
-### Also in my toolkit
+<h3 align="center">Also in my toolkit</h3>
 
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white) ![JUCE](https://img.shields.io/badge/JUCE-2C2C2C?style=for-the-badge&logo=juce&logoColor=white) ![Jellyfin](https://img.shields.io/badge/Jellyfin-00A4DC?style=for-the-badge&logo=jellyfin&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/JUCE-2C2C2C?style=for-the-badge&logo=juce&logoColor=white" alt="JUCE" />
+  <img src="https://img.shields.io/badge/Jellyfin-00A4DC?style=for-the-badge&logo=jellyfin&logoColor=white" alt="Jellyfin" />
+</p>
 
 <h2 align="center">GitHub stats</h2>
 
