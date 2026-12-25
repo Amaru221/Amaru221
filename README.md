@@ -10,9 +10,13 @@
 
 ## About me
 
-- I build **native, local-first software**: desktop apps for Windows and Linux, Android apps, and self-hosted tools.
-- My projects span **systems and audio programming, cross-platform UI, developer tooling and offensive security**.
-- I prefer software with no unnecessary accounts, no telemetry, and a self-hosted option whenever possible.
+I'm a cross-platform developer who likes software that runs natively and stays out of the way. Most of what I build falls into three areas:
+
+- **Desktop & systems** — native Windows and Linux apps in Rust, C++ and Python: live wallpapers, voice changers, game launchers and other apps that live close to the OS.
+- **Mobile** — Android apps in Kotlin and Jetpack Compose, plus cross-platform reading and utility apps built with Flutter.
+- **Self-hosted & developer tooling** — Go and TypeScript services, Jellyfin plugins in C#/.NET, and MCP servers for AI agents, including a self-hosted autonomous pentesting platform.
+
+I prefer software with no unnecessary accounts, no telemetry, and a self-hosted option whenever possible — so that's how I try to build it.
 
 ---
 
@@ -20,38 +24,19 @@
 
 **Languages**
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=sharp&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Go, Rust, Python, C#, C++, TypeScript, JavaScript, PHP, Dart, Kotlin, Java](https://skillicons.dev/icons?i=go,rust,py,cs,cpp,ts,js,php,dart,kotlin,java&theme=dark)
 
 **Frameworks & UI**
 
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
-![JUCE](https://img.shields.io/badge/JUCE-2C2C2C?style=flat-square&logo=juce&logoColor=white)
-![egui](https://img.shields.io/badge/egui-1B1B1B?style=flat-square)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white)
+![.NET, Flutter, Qt, React, Symfony](https://skillicons.dev/icons?i=dotnet,flutter,qt,react,symfony&theme=dark)
+
+<img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" height="32" /> <img src="https://img.shields.io/badge/JUCE-2C2C2C?style=flat-square&logo=juce&logoColor=white" alt="JUCE" height="32" />
 
 **Data & infrastructure**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
-![Jellyfin](https://img.shields.io/badge/Jellyfin-00A4DC?style=flat-square&logo=jellyfin&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![PostgreSQL, MySQL, SQLite, Docker, GitHub Actions, Linux, Windows, Git, Postman](https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,githubactions,linux,windows,git,postman&theme=dark)
+
+<img src="https://img.shields.io/badge/Jellyfin-00A4DC?style=flat-square&logo=jellyfin&logoColor=white" alt="Jellyfin" height="32" />
 
 ---
 
@@ -63,19 +48,6 @@
 <img src="https://streak-stats.demolab.com?user=Amaru221&theme=tokyonight&hide_border=true&locale=en" alt="Amaru221's GitHub streak: current streak, longest streak and total contributions" height="185" />
 
 </div>
-
----
-
-## Featured projects
-
-| Project | What it does | Built with |
-| --- | --- | --- |
-| **[ARTEX](https://github.com/Amaru221/ARTEX)** | Self-hosted, LLM-driven autonomous penetration testing. A planner splits goals, workers run real tools, and every finding stays bound to the assets and traffic that prove it. Community continuation of the original ARTEX project. | Go · TypeScript · PostgreSQL |
-| **[Jellybris](https://github.com/Amaru221/Jellybris)** + **[Jellyfin plugin](https://github.com/Amaru221/Jellyfin.Plugin.Jellybris)** | Native reader for Windows, macOS, Linux, Android and iOS for books, comics, PDFs and audiobooks from your Jellyfin server, plus a Jellyfin plugin that syncs highlights, notes, bookmarks, favorites and reading progress across devices. | Dart · Flutter · C# · .NET 10 |
-| **[Voicepad](https://github.com/Amaru221/Voicepad)** | Voice changer and soundboard for Windows: pitch, formant, robot, reverb and noise gate, routed to a virtual microphone for Discord, games and OBS. | C++ · JUCE |
-| **[Luma](https://github.com/Amaru221/Luma)** | A living, tactile Dynamic Island for any Android app (Android 8.0+). | Kotlin · Jetpack Compose |
-| **[Aura Engine](https://github.com/Amaru221/AuraEngine)** | Native Windows 10/11 live wallpaper manager: video and static wallpapers behind desktop icons, true multi-monitor support and auto-pause in fullscreen games. | Rust · egui |
-| **[mcp-architecture-context](https://github.com/Amaru221/mcp-architecture-context)** | Universal MCP server that maps code architecture and optimizes context for AI agents. | TypeScript |
 
 ---
 
