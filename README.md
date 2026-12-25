@@ -8,7 +8,7 @@
 
 <h2 align="center">About me</h2>
 
-I'm a cross-platform developer who likes software that runs natively and stays out of the way.<br>
+I'm Amaru221, a cross-platform developer focused on software engineering, modern development, native apps, and Open Source.<br>
 Most of what I build falls into three areas:
 
 **Desktop &amp; systems**<br>
